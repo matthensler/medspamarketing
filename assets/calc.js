@@ -1,0 +1,1 @@
+window.CALC={o:{a:['usd',function({cons,now,goal,val}){return cons*(goal-now)/100*val}],b:['num',function({cons,now,goal,val}){return cons*now/100}],c:['num',function({cons,now,goal,val}){return cons*goal/100}],d:['usd',function({cons,now,goal,val}){return cons*(goal-now)/100*val*12}]},share:"{a} more a month at your goal"};
